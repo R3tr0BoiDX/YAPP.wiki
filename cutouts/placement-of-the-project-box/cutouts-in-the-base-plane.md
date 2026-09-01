@@ -2,7 +2,7 @@
 
 # Cutouts in the Base Plane
 
-<figure><img src="/files/fQBYmf6BwVG1dcvOCQxp" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsBase.png" alt=""><figcaption></figcaption></figure>
 
 This code:
 
@@ -21,4 +21,4 @@ cutoutsBase =
 
 Creates this cutouts in the base plane:
 
-<figure><img src="/files/QMayqZwO9Ub3ktmH2aMi" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/cutoutsBase.png" alt=""><figcaption></figcaption></figure>

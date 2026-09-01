@@ -11,7 +11,7 @@ There are six shapes for cutouts: yappRectangl&#x65;**, rectangles with rounded 
 * yappCircleWithKey
 * yappPolygon
 
-<figure><img src="/files/vzhur96riVkrg7ROlL17" alt=""><figcaption><p>5 basic shapes and polygon</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/shapes-image.png" alt=""><figcaption><p>5 basic shapes and polygon</p></figcaption></figure>
 
 * yappRectangle
   * Uses the width and length parameters. radius is ignored

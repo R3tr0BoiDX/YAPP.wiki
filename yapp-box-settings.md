@@ -33,7 +33,7 @@ paddingLeft         =  5;
 
 With the `paddingFields` you define the space between the PCB and the (inside!) walls of your projectbox.
 
-<figure><img src="/files/rKmoNQwXgQAMXQDCg9sf" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_padding.png" alt=""><figcaption></figcaption></figure>
 
 ```
 //-- Edit these parameters for your own box
@@ -42,7 +42,7 @@ basePlaneThickness  = 4.0;
 lidPlaneThickness   = 1.2;
 ```
 
-<figure><img src="/files/zXoYfaxXQY4qpWVju2Rb" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPthickness.png" alt=""><figcaption></figcaption></figure>
 
 **`wallThickness`** determines the thickness of the standing walls. **`basePlaneThickness`** and **`lidPlaneThickness`** respectively determines the thickness of the base plane and the lid plane.
 
@@ -56,7 +56,7 @@ baseWallHeight      = 15;
 lidWallHeight       = 20;
 ```
 
-<figure><img src="/files/E0Nifs39t7ehtsh00Hvp" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPboxHeights.png" alt=""><figcaption></figcaption></figure>
 
 ```
 //-- ridge where base and lid off box can overlap
@@ -72,7 +72,7 @@ roundRadius         = 3.0;
 **`ridgeSlack`** makes some room between the lid-ridge and the base-ridge so they snap nicely in each other.\
 **`roundRadius`** is the diameter with which all edges are rounded.
 
-<figure><img src="/files/FImJGKnC84Ao7AcHCtGN" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPProundRidge.png" alt=""><figcaption></figcaption></figure>
 
 ```
 //-- How much the PCB needs to be raised from the base
@@ -83,6 +83,6 @@ standoffPinDiameter = 2.4;
 standoffHoleSlack   = 0.4;
 ```
 
-<div><figure><img src="/files/YdeHFKtk44Lejcc5h2nr" alt=""><figcaption></figcaption></figure> <figure><img src="/files/bEKsxwUYsOk77977NRgf" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPstandoff_cap.png" alt=""><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPstandoff.png" alt=""><figcaption></figcaption></figure></div>
 
 &#x20;

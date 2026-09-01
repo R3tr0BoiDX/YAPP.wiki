@@ -71,4 +71,4 @@ ridgeExtBack =
 
 Will have these Ridge Extensions as a result:
 
-<figure><img src="/files/hoMAFygF0xXPeAjazAXT" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/RidgeExtention.png" alt=""><figcaption></figcaption></figure>

@@ -4,7 +4,7 @@
 
 The **`pcbStandoffs`** defines the distance between the top of the “**base plane**” and the bottom of the printed circuit board. Opposite the **`standoffs`** are automatically made **`pushdowns`** on the `lid` that are exactly so long that the circuit board is neatly clamped between them.
 
-<figure><img src="/files/1gjbDqmVr0dZgSJDg6mT" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_stands-768x484.png" alt=""><figcaption></figcaption></figure>
 
 The **`pcbStands`** can be fitted with **`pins`** so that the printed circuit board is also fixed on the X and Y axes. How many “`pcb standoffs`” should come and where they should be is specified in the array **`pcbStands`**. The position of each **pcbStand** and it's dimensions are specified in one line.\
 This is how you use the **`pcbStands`** array:
@@ -61,7 +61,7 @@ pcbStands =
 This entry creates four pcbStands in all four corners of the PCB. Every pcbStand will have the default **Optional** values *standoffHeight*, *pcbThickness*, *standoffDiameter*, *standoffPinDiameter*, *standoffHoleSlack* and *automatic calculated fillet* and the ***n**-values yappBoth, yappPin,* and in the *yappCoordPCB* coördination syste&#x6D;*.*\
 This results in this:
 
-<figure><img src="/files/972BxE3dAJJ3FYyvqOUK" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/pcbStands_V30-simplest.png" alt=""><figcaption></figcaption></figure>
 
 You can also code this entry as:
 
@@ -117,7 +117,7 @@ Parameter **n(b)** can be one of the following (defaults to *yappPin*):
 
 If the **n(a)** parameter is **`yappBoth`** and the **n(b)** parameter is specified as **`yappPin`** then the pin will be printed on the *baseHalf* and a hole on the *lidHalf*.
 
-<div><figure><img src="/files/JkqZh0nyKLNbrne5shqf" alt="" width="413"><figcaption></figcaption></figure> <figure><img src="/files/Bt2pwWhMzRUPkiiZhb7Z" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPpcbstands.png" alt="" width="413"><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPpcbstand-3D.png" alt=""><figcaption></figcaption></figure></div>
 
 Parameter **n(c)** can be one or more of the following
 
@@ -151,7 +151,7 @@ It is possible to print a hole both on the Base (below) and on the Lid (above) b
 
 A ***fillet*** is a structure to strengthen the connectors by providing extra mass. Fillets are automatically added unless *yappNoFillets* is used.&#x20;
 
-<figure><img src="/files/KCfqfntnsv3fgtAB4pdd" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/fillets_v30.png" alt=""><figcaption></figcaption></figure>
 
 If you want to change the filletRadius (Optional parameter **p(7)**) then you have to provide al preceding params as well. But if you want to keep the default values for these parameters (in this case p(2, 3, 4, 5, and 6)) you can just enter '**undef**' for each of them.
 

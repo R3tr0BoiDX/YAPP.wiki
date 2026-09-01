@@ -4,7 +4,7 @@
 
 A "Light Tube" is a way to let a LED (or NeoPixel) shine only through the Lid. It projects the light on the Lid of the project box.
 
-<figure><img src="/files/SiWy6bV4XdPKVypCo70W" alt="" width="300"><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/lightTube.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ```
 Default origin = yappCoordPCB: PCB[0,0,0]
@@ -48,4 +48,4 @@ lightTubes =
 
 &#x20;You get these light tubes:
 
-<figure><img src="/files/IDn5YgGb6a0p6ztnnFW9" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/light-tubes-lightTubes.png" alt=""><figcaption></figcaption></figure>

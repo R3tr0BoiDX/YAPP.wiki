@@ -56,4 +56,4 @@ pcbStands =
 The first entry will create four 'standard' pcbStands based on the size of the PCB.\
 The next four entries will create one pcbStand each for a second PCB that is 5mm thick \[p(3)] and that stands 10mm above the base \[p(2)]. The fillet radius \[p(7)] for each of these stands is set to 1mm.
 
-<figure><img src="/files/mjW2PRlNlQZ4Il6DU4X2" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/secondPCBstands.png" alt=""><figcaption></figcaption></figure>

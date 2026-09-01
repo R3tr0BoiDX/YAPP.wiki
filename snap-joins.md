@@ -26,6 +26,6 @@ snapJoins   =
 
 ```
 
-<figure><img src="/files/u0PV39lo5ImuWIaD7j34" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/snapJoinsSBS.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="/files/Ho7GjgebQbgEvTNNF8yT" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/snapJounsOnTOP.png" alt=""><figcaption></figcaption></figure>

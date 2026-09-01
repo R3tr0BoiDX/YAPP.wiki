@@ -43,7 +43,7 @@ labelsPlane =
 
 ```
 
-<div><figure><img src="/files/PX6mg4T6MeMEahpoa3lr" alt=""><figcaption></figcaption></figure> <figure><img src="/files/PK4YwVzvDpBGOTVGF1BX" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPlabelsBase.png" alt=""><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPlabelsLid.png" alt=""><figcaption></figcaption></figure></div>
 
 Here is an example if the use of the Depth (**p(3)**) parameter:
 
@@ -58,6 +58,6 @@ labelsPlane =
 ];
 ```
 
-<figure><img src="/files/V21nme0U3y0gwtz9olty" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPlabelsDepth.png" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="/files/n9vIVQpIek0kr6v67uxk" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/Screenshot-2023-12-05-at-12.42.59.png" alt=""><figcaption></figcaption></figure>

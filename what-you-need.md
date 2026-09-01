@@ -10,12 +10,12 @@
 
 You can download the `YAPP_Box` as a “`.zip`” file from [github](https://github.com/mrWheel/YAPP_Box).&#x20;
 
-<figure><img src="/files/NyegNMYSnAm7IDNQLBMh" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/Download_zip_YAPP_Box.png" alt=""><figcaption></figcaption></figure>
 
 Extract the “**`YAPP_Box-main.zip`**” file into your openSCAD projects folder. You now have a new folder “**`YAPP_Box-main`**” containing several sample files and the `YAPPgenerator.scad` library. \
 As there are many examples in this folder I would leave the folder structure as it is and copy the examples (in the `examples` sub-folder) you want to try out to your opensSCAD project folder. Also best practise is not to change the `YAPP_Template.scad` file but save a copy to the folder where you want to make a new project box. That way you leave the `YAPP_Template.scad` in tact for your next project.
 
-<figure><img src="/files/KOgaQgIqkltesMCSQRQB" alt="" width="242"><figcaption><p>Download .zip</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_zip.png" alt="" width="242"><figcaption><p>Download .zip</p></figcaption></figure>
 
 {% hint style="warning" %}
 Depending on how you downloaded YAPP (`git clone` or by a `.zip` file) **YAPP\_Box\_main** sometimes is named **YAPP\_Box**
@@ -25,7 +25,7 @@ Depending on how you downloaded YAPP (`git clone` or by a `.zip` file) **YAPP\_B
 
 If you have `git` installed on your computer you can also clone the `YAPP_Box`. Click on the two squares icon to copy the URL to the clipboard.
 
-<figure><img src="/files/nCLBKhGasrbxMQvhdCdl" alt=""><figcaption><p>Copy clone URL</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/Clone_YAPP_Box.png" alt=""><figcaption><p>Copy clone URL</p></figcaption></figure>
 
 Now, in a terminal window go to the folder where you want to save the library and clone the `YAPP_Box` using the URL you just copied to the clipboard:
 
@@ -36,7 +36,7 @@ git clone https://github.com/mrWheel/YAPP_Box.git
 
 You now have a folder that looks like this:
 
-<figure><img src="/files/rX2BMI3wHcAfmNQuhpFN" alt="" width="323"><figcaption><p>cloned YAPP_Box</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_Clone.png" alt="" width="323"><figcaption><p>cloned YAPP_Box</p></figcaption></figure>
 
 ## Where to put the YAPPgenerator.scad
 
@@ -44,11 +44,11 @@ In the folder "`YAPP_Box`" you will find the `YAPPgenerator.scad` file that is t
 
 * **\[1]** Save the `YAPPgenerator.scad` library in the library folder of your openSCAD installation
 
-<figure><img src="/files/NGgiwXgQRJm8dzTVXUXF" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/showLibraryFolder.png" alt="" width="375"><figcaption></figcaption></figure>
 
 &#x20;         And place the `YAPPgenerator.scad` file in that folder.
 
-<figure><img src="/files/6LPdzFEx4n5Np6LA88EC" alt="" width="255"><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/libraryFolder.png" alt="" width="255"><figcaption></figcaption></figure>
 
 &#x20;         Now, in your openSCAD programs you can include this (now **global**) library with the \
 &#x20;         following code:

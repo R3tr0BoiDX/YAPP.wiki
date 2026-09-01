@@ -22,11 +22,11 @@ The following are the predefined masks:
 * maskOffsetBars
 * maskSquares
 
-<figure><img src="/files/g9t2paxEdAbBaMAhVUsm" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/n-b-n-c-mask-definition-image-1.png" alt=""><figcaption></figcaption></figure>
 
 To use a mask without modifiers **n(b)** you can simply list the mask name.  For example **maskHoneycomb**.
 
-<figure><img src="/files/ZmV6rkMpZjYiSDkONumq" alt=""><figcaption><p><strong>maskHoneycomb</strong></p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/n-b-n-c-mask-definition-image-2.png" alt=""><figcaption><p><strong>maskHoneycomb</strong></p></figcaption></figure>
 
 To use a mask with optional modifiers **n(c)** you can specify a vector (list enclosed in \[]'s) as follows:
 
@@ -43,7 +43,7 @@ rotation = the angle to rotate the mask in reference to the cutout.
 
 for example **\[maskHoneycomb, 0, 3.3, 30]**. This will select the honeycomb shaped mask with a vertical offset of 3.3mm and rotated 30 degrees.
 
-<figure><img src="/files/V9ydCAc4XbEVC4EtU6ij" alt=""><figcaption><p><strong>[maskHoneycomb, 0, 3.3, 30]</strong></p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/n-b-n-c-mask-definition-image-3.png" alt=""><figcaption><p><strong>[maskHoneycomb, 0, 3.3, 30]</strong></p></figcaption></figure>
 
 you can only use n(b) or n(c) on the same object.
 

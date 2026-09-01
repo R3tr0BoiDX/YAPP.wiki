@@ -30,4 +30,4 @@ cutoutsLeft =
 
 The result for the first object is on the left, for the second on the right:
 
-<figure><img src="/files/QGV9uytAZWGRja36HlON" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/depthParameter.png" alt=""><figcaption></figcaption></figure>

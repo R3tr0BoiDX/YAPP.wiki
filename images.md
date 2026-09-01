@@ -28,4 +28,4 @@ imagesPlane =
 ];
 ```
 
-<figure><img src="/files/YNDNQmzkxzQHmrUp6VbM" alt=""><figcaption><p>The RX/TX is a text label, and the other red stuff is an SVG logo.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/313781514-ca6b2599-8c68-4e8b-aa70-75cac555252d.png" alt=""><figcaption><p>The RX/TX is a text label, and the other red stuff is an SVG logo.</p></figcaption></figure>

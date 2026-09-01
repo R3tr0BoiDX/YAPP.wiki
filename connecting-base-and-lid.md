@@ -48,7 +48,7 @@ connectors   =
 ];
 ```
 
-<figure><img src="/files/NIgb8NjCo5FVqt45o3GW" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_connector.png" alt=""><figcaption></figcaption></figure>
 
 The **Optional** parameter **n(b)** specifies whether there will be space for the PCB (*yappCoordPCB*) between the two parts of the connector or not (default *yappCoordBox*) as well as the origin of the posX and posY values.
 
@@ -68,7 +68,7 @@ connectors   =
 
 Results in these connectors:
 
-<figure><img src="/files/yG6VR51Nmcbwc7yhpf8N" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_connectPCB.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Thanks to *Oliver Grafe*
@@ -76,10 +76,10 @@ Thanks to *Oliver Grafe*
 
 The depth of the screw is changed with the standoffHeight so you don't have to buy new screws every time you make a projectbox with a different height.
 
-<figure><img src="/files/Butuk5pszlmGwKUQFApk" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPstandoffHeight.png" alt=""><figcaption></figcaption></figure>
 
 ### Melt Inserts
 
 You have to press/melt an **`insert`** into the Lid-connector.&#x20;
 
-<div><figure><img src="/files/Egj06xdkgF30vI47cF4h" alt=""><figcaption></figcaption></figure> <figure><img src="/files/aifhNms0BoWrtFQKpV5o" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/Ruthex-insert-a.png" alt=""><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/Ruthex-insert-b.png" alt=""><figcaption></figcaption></figure></div>

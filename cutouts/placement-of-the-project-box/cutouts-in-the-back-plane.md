@@ -14,4 +14,4 @@ cutoutsBack =
 
 ```
 
-<figure><img src="/files/mr8Iud97jwZp0es6KaDh" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsBack.png" alt=""><figcaption></figcaption></figure>

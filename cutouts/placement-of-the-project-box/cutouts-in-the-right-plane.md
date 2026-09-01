@@ -13,4 +13,4 @@ This code:
 
 </code></pre>
 
-<div><figure><img src="/files/QbEHSznvyvDvNrWTDPRQ" alt=""><figcaption></figcaption></figure> <figure><img src="/files/gn6ZXCzxukRHMmiknoD9" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsRight.png" alt=""><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsRight-S.png" alt=""><figcaption></figcaption></figure></div>

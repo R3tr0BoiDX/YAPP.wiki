@@ -34,4 +34,4 @@ cutoutsLid  =
    ,[110, 50, 20, 20, undef, yappPolygon, shape6ptStar, yappCenter]     //(L)
 ```
 
-<figure><img src="/files/9B6jM8pzetMMGkOeNqFM" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/yappCenterDemo.png" alt=""><figcaption></figcaption></figure>

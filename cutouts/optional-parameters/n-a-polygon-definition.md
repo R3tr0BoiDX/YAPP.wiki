@@ -15,7 +15,7 @@ n(a) = { yappPolygonDef } : Required if shape = yappPolygon specified
 * shapeTriangle2- triangle with height and width matching the bounding rectangle. At 90 degree increments the base of the triangle aligns with the bounding box.&#x20;
 * shapeArrow - Home plate shaped arrow. Useful for buttons.
 
-<figure><img src="/files/ph2NEzjGIWWrdtYxKz6A" alt=""><figcaption><p>20x20 shapes with the bounding rectangle in pink.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/shape_animation.gif" alt=""><figcaption><p>20x20 shapes with the bounding rectangle in pink.</p></figcaption></figure>
 
 Notice how the center affects the rotation of the shapes.
 

@@ -42,7 +42,7 @@ boxMounts   =
 
 The mounts are placed on the base (default):
 
-<figure><img src="/files/ytvfwM03GGAOyovnzRPM" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/boxMounts_a.png" alt=""><figcaption></figcaption></figure>
 
 With **n(c)** set to `yappLid` the mounts are placed at the lid:
 
@@ -54,7 +54,7 @@ boxMounts   =
 ];
 ```
 
-<figure><img src="/files/J34Jjn3BOIzX6eDEg58h" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/boxMounts_lid.png" alt=""><figcaption></figcaption></figure>
 
 #### n(d) - yappCenter
 
@@ -70,7 +70,7 @@ boxMounts   =
 
 The mounts pos is centered around the, well, 'center' of the mounts:
 
-<figure><img src="/files/zZYZL8D0MvheLHcQnQ4a" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/boxMounts_Center.png" alt=""><figcaption></figcaption></figure>
 
 #### p(2) - negative width
 
@@ -85,4 +85,4 @@ boxMounts   =
 ];
 ```
 
-<figure><img src="/files/PIpljIjgVRI1vTJ73Okc" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/boxMounts_Negative.png" alt=""><figcaption></figcaption></figure>

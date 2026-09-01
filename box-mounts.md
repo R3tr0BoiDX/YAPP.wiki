@@ -40,4 +40,4 @@ baseMounts   =
 ];
 ```
 
-<div><figure><img src="/files/XyAsUbWyUrrgNEIOk99E" alt=""><figcaption></figcaption></figure> <figure><img src="/files/WJ91LoYos0GuofYZ4am5" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPpcbmountsLeft.png" alt=""><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPpcbmountsRight.png" alt=""><figcaption></figcaption></figure></div>

@@ -39,7 +39,7 @@ YAPPgenerate();
 
 This will result in this project box:
 
-<figure><img src="/files/THl66xilV8ylXuexyWKh" alt="" width="375"><figcaption><p>Simplest Project Box</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/simplesProjectBox.png" alt="" width="375"><figcaption><p>Simplest Project Box</p></figcaption></figure>
 
 The Lid (green) will fit nicely over the Base (brown). But it would be nice if the Lid snaps on to the Base so it won't come off easily.
 
@@ -58,11 +58,11 @@ snapJoins   =
 
 The first element tells the YAPPgenerator to add a snap-join with a length of 5mm at 6mm from the back of the box to both the left and right of the box. The second element tells the YAPPgenerator to add a snap-join of also 5mm at 'pcbLength-6' or '40-6' or 34mm from the back (which is 6mm from the front) and also at the left and the right of the box. The resulting box looks like this:
 
-<figure><img src="/files/cOrB2HIjHGZFvinxZxfs" alt="" width="375"><figcaption><p>Simple Box with snapJoins</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/simpleBoxWithSnapJoins.png" alt="" width="375"><figcaption><p>Simple Box with snapJoins</p></figcaption></figure>
 
 The snapJoins will click in each other and keep the Lid firmly connected with the Base.
 
-<figure><img src="/files/nfv5e2dMOxlzm9AUy2Ja" alt="" width="375"><figcaption><p>Lid snapped on the Base</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/simpleBoxOnTop.png" alt="" width="375"><figcaption><p>Lid snapped on the Base</p></figcaption></figure>
 
 Next we like to have control over the height of the Lid and Base. You can do that by adding the next two lines of code:
 
@@ -73,7 +73,7 @@ baseWallHeight = 15;
 
 The *inside* height of the project box will now be 25mm.
 
-<figure><img src="/files/M7s5s6SetklEtUUsEbWc" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/simpleBoxCutOut.png" alt=""><figcaption></figcaption></figure>
 
 The complete code to generate the above project box:
 

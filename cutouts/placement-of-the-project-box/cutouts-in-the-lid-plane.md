@@ -20,4 +20,4 @@ cutoutsLid =
 
 Will result in this lid:
 
-<figure><img src="/files/tguyFAkqqZeHfHd90n4g" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/cutoutsLid.png" alt=""><figcaption></figcaption></figure>

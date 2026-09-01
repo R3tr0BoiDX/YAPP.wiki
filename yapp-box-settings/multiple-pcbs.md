@@ -51,4 +51,4 @@ Note: The first line should not be changed, except for the 0,0 (posX, posY).pcb 
 ];
 ```
 
-<figure><img src="/files/jMmN4u7IQ27flQ1XiygI" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/multiple-pcbs-image.png" alt=""><figcaption></figcaption></figure>

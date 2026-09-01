@@ -4,7 +4,7 @@
 
 If you have one or more tactile switches on your PCB you can make a knop guide with witch you can push the tactile switch. You can size the button in any dimension you like and you can control the height of the button above the Lid (all within limits).
 
-<figure><img src="/files/b0yESY9yqt1rYnDASlsX" alt="" width="244"><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/buttonGuides.png" alt="" width="244"><figcaption></figcaption></figure>
 
 The API for push buttons is:
 
@@ -42,11 +42,11 @@ The API for push buttons is:
 //-------------------------------------------------------------------
 ```
 
-<figure><img src="/files/eBUxCTwH7441qR875LKh" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/pushButtonStuff.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="/files/EjUDOOu7Q8AQB5yV3GMt" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_Demo_buttons_v30_ImageA.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="/files/Kxn7ZWd818sXGQqC8rUf" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/push-buttons-pushButtons.png" alt=""><figcaption></figcaption></figure>
 
 The three buttons in the above images are created with this code:
 
@@ -59,4 +59,4 @@ pushButtons =
 ];     
 ```
 
-<figure><img src="/files/HexFwypdBhKqjzMjTINQ" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/tacktileSwitches.png" alt=""><figcaption></figcaption></figure>

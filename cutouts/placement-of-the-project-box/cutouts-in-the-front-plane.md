@@ -2,7 +2,7 @@
 
 # Cutouts in the Front Plane
 
-<figure><img src="/files/TcXxfOoU5ZADAe69xIKI" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsFront.png" alt=""><figcaption></figcaption></figure>
 
 This code:
 
@@ -17,4 +17,4 @@ cutoutsFront =
 
 Will produce this:
 
-<figure><img src="/files/nnAMRvVS1MneOj6USCbp" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsFront-c.png" alt=""><figcaption></figcaption></figure>

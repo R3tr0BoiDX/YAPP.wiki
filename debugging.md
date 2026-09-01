@@ -114,7 +114,7 @@ When **true** it the Base and Lid are printed side by side. This is usually the 
 
 When **false** the Base and Lid are printed "*on top*" of each other.
 
-<div><figure><img src="/files/lwvlv0ce9Kmz2Gcy0wMp" alt=""><figcaption><p>showSideBySide = false, onLidCap = 15</p></figcaption></figure> <figure><img src="/files/Tjc10TF9WR0cafduBQ5u" alt=""><figcaption><p>showSideBySide = true, shiftLid = 10</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPssbs_false.png" alt=""><figcaption><p>showSideBySide = false, onLidCap = 15</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPssbs_true.png" alt=""><figcaption><p>showSideBySide = true, shiftLid = 10</p></figcaption></figure></div>
 
 #### onLidGap
 
@@ -134,71 +134,71 @@ If **true** the **`baseWalls`** are not printed so you can see the inside of the
 
 If **true** the **`lidWalls`** are not printed so you can see the inside of the box
 
-<div><figure><img src="/files/zeDUvh9zrkzHcsgy5BLg" alt=""><figcaption><p>hideBaseWall = false, hideLidWall = false</p></figcaption></figure> <figure><img src="/files/zgFWfh3AJmBFTuBJSih8" alt=""><figcaption><p>hideBaseWall = true, hideLidWall = true</p></figcaption></figure> <figure><img src="/files/CClOFL8WxMgrSvG9GcZy" alt=""><figcaption><p>HideBaseWall = true, hideLidWall = false</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPhideWallsFalse.png" alt=""><figcaption><p>hideBaseWall = false, hideLidWall = false</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPhideLidWalls.png" alt=""><figcaption><p>hideBaseWall = true, hideLidWall = true</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPhideBaseWalls.png" alt=""><figcaption><p>HideBaseWall = true, hideLidWall = false</p></figcaption></figure></div>
 
 #### showOrientation
 
 When **true** the text Front, Right, Back and Left are printed at the four planes. When creating a STL file the orientation markers are never printed!
 
-<div><figure><img src="/files/CIcEYbZpMuniskmbJo6q" alt=""><figcaption><p>showOrientation = false</p></figcaption></figure> <figure><img src="/files/zE6lTWlLpxjd4nSKk1Oa" alt=""><figcaption><p>showOrientation = true</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowOrientation_false.png" alt=""><figcaption><p>showOrientation = false</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowOrientation_true.png" alt=""><figcaption><p>showOrientation = true</p></figcaption></figure></div>
 
 #### showPCB
 
 For reference and for getting a feel of the projectbox it is, sometimes, handy to show exactly where the PCB will fit into the projectbox.\
 When **true** a (dummy) PCB is printed. When **false** no PCB is printed.
 
-<div><figure><img src="/files/Sfts15Egd8O6G9Lk3C5y" alt=""><figcaption><p>showPCB = false</p></figcaption></figure> <figure><img src="/files/etlrDnfPjzbc1oBms7H9" alt=""><figcaption><p>showPCB = true</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowPCB_false.png" alt=""><figcaption><p>showPCB = false</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowPCB_true.png" alt=""><figcaption><p>showPCB = true</p></figcaption></figure></div>
 
 #### showMarkersPCB
 
 To get a better feel where the pcb\[0,0,0] point is you can set **`showMarkersPCB`** to **true**. The vertical black markers are on the exact corners of the PCB. The horizontal black markers are drawn at the top of the PCB.&#x20;
 
-<div><figure><img src="/files/BELwhgoAI16uY130O1N4" alt=""><figcaption><p>showPCBmarkers = true, showPCB = true</p></figcaption></figure> <figure><img src="/files/IpTfDmKZuXLiBfm2k3He" alt=""><figcaption><p>showPCBmarkers = true, showPCB = false</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowPCBandMarkers_true.png" alt=""><figcaption><p>showPCBmarkers = true, showPCB = true</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowPCBmarkers_true.png" alt=""><figcaption><p>showPCBmarkers = true, showPCB = false</p></figcaption></figure></div>
 
 #### showMarkersBox
 
 When **true** it will show a vertical red marker at posX=0 and posY=0
 
-<div><figure><img src="/files/qLEHfkxLgym0l3Hrg7R0" alt=""><figcaption><p>showShellZero = false</p></figcaption></figure> <figure><img src="/files/AX3PIepa2nTDWALwiKSN" alt=""><figcaption><p>showShellZero = true</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowShellZero_false.png" alt=""><figcaption><p>showShellZero = false</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowShellZero_true.png" alt=""><figcaption><p>showShellZero = true</p></figcaption></figure></div>
 
 #### showMarkersBoxInside
 
 When **true** it will show a vertical blue marker at posX=0 and posY=0 and two blue markers in the length and width of the project box at posZ=0.
 
-<figure><img src="/files/NUwtIjr644QXDzVRqVWy" alt="" width="444"><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/yappCoordBoxInside.png" alt="" width="444"><figcaption></figcaption></figure>
 
 #### showCenterMarkers
 
 When **true,** blue center markers are printed just below the projectbox.
 
-<figure><img src="/files/hcKJabNajrr4gUlo6WHP" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPshowCenterMarkers.png" alt=""><figcaption></figcaption></figure>
 
 #### inspectX
 
 With a value greater than zero you get a cross section of the projectbox from the Front towards the Back. A negative value gives a cross section from the Back towards the Front.
 
-<div><figure><img src="/files/CO476RFrFTR5rjQjegGh" alt=""><figcaption><p>inspectX = negative</p></figcaption></figure> <figure><img src="/files/ACFHqADB4ZLi7qfQX2E9" alt=""><figcaption><p>inspectX = positive</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPInspextX_neg.png" alt=""><figcaption><p>inspectX = negative</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPinspectX_pos.png" alt=""><figcaption><p>inspectX = positive</p></figcaption></figure></div>
 
 #### inspectY
 
 With a value greater than zero you get a cross section of the projectbox from the Left towards Right. A negative value gives a cross section from the Right towards Left.
 
-<div><figure><img src="/files/yqlhgmmJXr2Nayoaotm2" alt=""><figcaption><p>inspectY = negative</p></figcaption></figure> <figure><img src="/files/clQuUnEmuvCcb41teSss" alt=""><figcaption><p>inspectY = positive</p></figcaption></figure></div>
+<div><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPinspectY_neg.png" alt=""><figcaption><p>inspectY = negative</p></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPinspectY_pos.png" alt=""><figcaption><p>inspectY = positive</p></figcaption></figure></div>
 
 #### inspectLightTubes
 
 If **-1 or 1** shows the inner structure of the light tubes.
 
-<figure><img src="/files/ATXDsA4HB31D0lEm5moh" alt=""><figcaption><p>left: inspectLightTubes = 0, right: inspectLightTubes = 1 (or -1)</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/debugging-lightTubes.png" alt=""><figcaption><p>left: inspectLightTubes = 0, right: inspectLightTubes = 1 (or -1)</p></figcaption></figure>
 
 #### inspectButtons
 
 If **-1** or **1** shows the inner structure of the push buttons.
 
-<figure><img src="/files/G4bfpW34xWXcYsQRweIS" alt=""><figcaption><p>left: inspectButtons = 0, right: inspectButtons = 1 (or -1)</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/debugging-pushButtons.png" alt=""><figcaption><p>left: inspectButtons = 0, right: inspectButtons = 1 (or -1)</p></figcaption></figure>
 
 #### showSwitches
 
 If **true** tries to show an impression of the tactile switches.
 
-<figure><img src="/files/vKRnxSniSGyl4eToUKfe" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/showSwitches.png" alt=""><figcaption></figcaption></figure>

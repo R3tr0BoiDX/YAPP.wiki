@@ -14,4 +14,4 @@ cutoutsLeft =
 
 ```
 
-<div data-full-width="false"><figure><img src="/files/4gzmpU4B9cpC9YrQMhCQ" alt=""><figcaption></figcaption></figure> <figure><img src="/files/9xQzptP4KdgD7DkshKAd" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsLeft.png" alt=""><figcaption></figcaption></figure> <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPcutoutsLeft-S.png" alt=""><figcaption></figcaption></figure></div>
