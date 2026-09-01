@@ -19,4 +19,4 @@ n(a) = { yappPolygonDef } : Required if shape = yappPolygon specified
 
 Notice how the center affects the rotation of the shapes.
 
-see [Polygon Definition](../../advanced-options/polygon-definitions.md) to create your own polygons.
+see [Polygon Definition](https://github.com/R3tr0BoiDX/YAPP/wiki/polygon-definitions) to create your own polygons.

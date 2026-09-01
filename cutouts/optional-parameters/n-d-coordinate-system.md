@@ -8,4 +8,4 @@ n(d) = { <yappCoordPCB> | yappCoordBox | yappCoordBoxInside }
 
 This specifies the coordinate system to use for the positioning of the cutout.
 
-See [Coordinate Systems](../../coordinate-systems.md) for details.
+See [Coordinate Systems](https://github.com/R3tr0BoiDX/YAPP/wiki/coordinate-systems) for details.

@@ -47,4 +47,4 @@ for example **\[maskHoneycomb, 0, 3.3, 30]**. This will select the honeycomb sha
 
 you can only use n(b) or n(c) on the same object.
 
-see [Mask Definition](../../advanced-options/mask-definitions.md) for how to create your own masks.
+see [Mask Definition](https://github.com/R3tr0BoiDX/YAPP/wiki/mask-definitions) for how to create your own masks.
