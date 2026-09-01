@@ -9,7 +9,7 @@ include <./YAPPgenerator_v3.scad>
 YAPPgenerate();
 ```
 
-This assumes that the `YAPPgenerator_v3.scad` library file is in the same location as your script.  If it is in another location update the "./" as needed to locate the library (see [What you need](/yappgenerator_en/what-you-need.md)).&#x20;
+This assumes that the `YAPPgenerator_v3.scad` library file is in the same location as your script.  If it is in another location update the "./" as needed to locate the library (see [What you need](what-you-need.md)).&#x20;
 
 These two lines of code will include the API and generate a box (in this case with all of the default settings).
 

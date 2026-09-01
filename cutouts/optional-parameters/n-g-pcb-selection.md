@@ -6,4 +6,4 @@
 n(g) = [yappPCBName, "XXX"] : Specify a PCB. Defaults to [yappPCBName, "Main"]
 ```
 
-See [Specify a PCB](/yappgenerator_en/advanced-options/specify-a-pcb.md)  for usage instructions.
+See [Specify a PCB](../../advanced-options/specify-a-pcb.md)  for usage instructions.

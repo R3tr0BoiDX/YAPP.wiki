@@ -33,7 +33,7 @@ With this type of connector you can connect the Base and the Lid together.
 ```
 
 For every entry in the connectors array at least the first seven (0..6) parameters are required. All the others can be omitted.\
-Look at [YAPPgenerator API](/yappgenerator_en/yappgenerator-api.md) to see how to use **Optional** parameters.
+Look at [YAPPgenerator API](yappgenerator-api.md) to see how to use **Optional** parameters.
 
 Example:
 
