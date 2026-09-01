@@ -70,9 +70,8 @@ Results in these connectors:
 
 <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_connectPCB.png" alt=""><figcaption></figcaption></figure>
 
-{% hint style="info" %}
-Thanks to *Oliver Grafe*
-{% endhint %}
+> Thanks to *Oliver Grafe*
+
 
 The depth of the screw is changed with the standoffHeight so you don't have to buy new screws every time you make a projectbox with a different height.
 

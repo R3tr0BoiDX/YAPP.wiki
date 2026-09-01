@@ -49,6 +49,5 @@ module lidHookInside()
 
 <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPPhooks.png" alt=""><figcaption></figcaption></figure>
 
-{% hint style="warning" %}
-**Hooks** are only partially controlled by the YAPPgenerator!&#x20;
-{% endhint %}
+> **Hooks** are only partially controlled by the YAPPgenerator!&#x20;
+

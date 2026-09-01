@@ -17,9 +17,8 @@ As there are many examples in this folder I would leave the folder structure as 
 
 <figure><img src="https://raw.githubusercontent.com/wiki/R3tr0BoiDX/YAPP/assets/YAPP_zip.png" alt="" width="242"><figcaption><p>Download .zip</p></figcaption></figure>
 
-{% hint style="warning" %}
-Depending on how you downloaded YAPP (`git clone` or by a `.zip` file) **YAPP\_Box\_main** sometimes is named **YAPP\_Box**
-{% endhint %}
+> Depending on how you downloaded YAPP (`git clone` or by a `.zip` file) **YAPP\_Box\_main** sometimes is named **YAPP\_Box**
+
 
 ### Clone the YAPP\_Box from github
 

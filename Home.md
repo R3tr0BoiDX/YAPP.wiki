@@ -20,6 +20,4 @@ In this book I explain what the principles of this **`YAPPgenerator`** are and h
 
 With the YAPPgenerator as a basis you can make complex project boxes
 
-{% hint style="info" %}
-The name ***YAPPgenerator*** is inspired by the Great and Famous [YACC](https://en.wikipedia.org/wiki/Yacc) (Yet Another Compiler Compiler)
-{% endhint %}
+> The name ***YAPPgenerator*** is inspired by the Great and Famous [YACC](https://en.wikipedia.org/wiki/Yacc) (Yet Another Compiler Compiler)
